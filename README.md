@@ -1,6 +1,6 @@
-# sacrcv.github.io
+# shehreen3764azad.github.io
 
-Source for my personal academic website: https://sacrcv.github.io/
+Source for my personal academic website: https://shehreen3764azad.github.io/
 
 Static HTML and CSS, served by GitHub Pages from the `master` branch.
 
